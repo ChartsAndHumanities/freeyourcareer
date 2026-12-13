@@ -412,17 +412,18 @@ h1, h2, h3, .brand-text {
   color: var(--text-muted);
   font-weight: 500;
 }
-
 /* ===== How to work with me ===== */
 .work-box {
   background: var(--bg-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 2.25rem 2.5rem;
+  max-width: 76ch;
 }
 
 .work-copy {
-  max-width: 72ch;
+  max-width: 68ch;
+  padding-right: 1rem;
 }
 
 .work-copy h2 {
