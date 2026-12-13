@@ -92,40 +92,16 @@ h1, h2, h3, .brand-text {
   color: var(--text-muted);
 }
 
-.linkedin-slot {
-  flex: 1;
+.header-right {
   display: flex;
-  justify-content: center;
   align-items: center;
-  min-width: 2rem;
-}
-
-.social-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--primary);
-  background: var(--bg-alt);
-  border: 1px solid var(--border);
-  text-decoration: none;
-  padding: 0.42rem 0.5rem;
-  border-radius: 7px;
-  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-}
-
-.social-link:hover {
-  color: var(--accent);
-  background: var(--bg-alt);
-}
-
-.icon-linkedin {
-  display: block;
+  gap: 0.55rem;
+  margin-left: auto;
 }
 
 .main-nav {
   display: flex;
   align-items: center;
-  justify-content: center;
   gap: 0.25rem;
 }
 
@@ -146,6 +122,28 @@ h1, h2, h3, .brand-text {
   color: var(--primary);
   background: var(--surface);
   box-shadow: 0 3px 8px rgba(22, 50, 79, 0.14);
+}
+
+.header-right .social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  padding: 0.32rem 0.45rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.header-right .social-link:hover,
+.header-right .social-link:focus-visible {
+  color: var(--accent);
+  background: var(--surface);
+  box-shadow: 0 3px 8px rgba(22, 50, 79, 0.14);
+}
+
+.icon-linkedin {
+  display: block;
 }
 
 .header-cta {
@@ -412,6 +410,7 @@ h1, h2, h3, .brand-text {
   color: var(--text-muted);
   font-weight: 500;
 }
+
 /* ===== How to work with me ===== */
 .work-box {
   background: var(--bg-alt);
@@ -595,6 +594,12 @@ h1, h2, h3, .brand-text {
   .card-grid-2,
   .work-box {
     grid-template-columns: 1fr;
+    max-width: none;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .work-copy {
+    padding-right: 0;
   }
 
   .hero-photo-wrap {
